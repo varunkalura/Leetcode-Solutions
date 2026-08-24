@@ -6,19 +6,17 @@ My solutions to LeetCode problems in C++, organized by DSA patterns.
 
 | Pattern | Problems Solved |
 |---|---:|
-| Two Pointers | 16 |
+| Two Pointers | 17 |
 | Sliding Window | 11 |
-| Binary Search | Coming soon |
-| Linked List | Coming soon |
-| Stack | Coming soon |
-| Trees | Coming soon |
+| Slow & Fast Pointers | 5 |
+| **Total** | **33** |
 
 ## Language
 
-C++
+- C++
 
 ## Goal
 
-To improve my problem-solving skills by learning and practicing DSA patterns through LeetCode.
+To improve my problem-solving skills by learning and practicing different DSA patterns through LeetCode.
 
-I will keep updating this repository as I progress through different DSA patterns.
+I will continue updating this repository as I learn new patterns and solve more problems.
